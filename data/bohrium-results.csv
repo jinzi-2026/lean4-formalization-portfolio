@@ -1,0 +1,154 @@
+challenge_id,best_score,attempts,status,group,title
+openai-math-lean-4-robust-four-row-matrix-permanen-2e65fe3d,100,1,passed (full marks),formal,OpenAI Math Lean 4: Robust Four-Row Matrix Permanent Inequality
+openai-math-lean-4-almost-sure-spectrum-of-the-2d-84512533,100,1,passed (full marks),formal,OpenAI Math Lean 4: Almost-Sure Spectrum of the 2D Planar Anderson Model
+openai-math-lean-4-forced-free-energy-limit-of-hon-c0766050,100,1,passed (full marks),formal,OpenAI Math Lean 4: Forced Free Energy Limit of Honeycomb Self-Avoiding Walks
+openai-math-lean-4-seven-coloring-of-the-unit-dist-14b342de,100,1,passed (full marks),formal,OpenAI Math Lean 4: Seven-Coloring of the Unit-Distance Plane (Hadwiger-Nelson)
+challenge-16d4414d,87.6667,1,passed,workflow,论文逻辑与论证审查
+challenge-d403dce6,85,1,passed,workflow,写作14｜基金申请书写作
+challenge-2e2c5820,84,1,passed,workflow,实验方案可行性评估
+ppt-c7b80f0d,80.6667,1,passed,workflow,论文转学术 PPT
+challenge-9e7302fd,79,1,passed,workflow,研究方法与统计审查
+challenge-de9f0708,78,2,passed,workflow,学术规范与合规检查
+challenge-20870c35,78,1,passed,workflow,学术汇报内容组织
+challenge-0467f5db,77,1,passed,workflow,检索覆盖率与遗漏分析
+challenge-f4bca185,76.3333,1,passed,workflow,文献数据清洗与标准化
+challenge-1bd90d8a,75.3333,1,passed,workflow,科研数据图表生成与编辑
+challenge-9313ad0a,75.3333,1,passed,workflow,写作19｜思维导图
+product-arena-02-7051d92d,75.3333,1,passed,workflow,写作02｜学术语言润色
+challenge-0999879e,74.6667,1,passed,workflow,论文质量审查
+challenge-9ec929fe,74.3333,1,passed,workflow,科研代码生成与执行
+challenge-308a6fdc,74.3333,1,passed,workflow,写作01｜学术论文写作
+challenge-15c85674,74,1,passed,workflow,文献智能问答
+challenge-9034312d,73.6667,1,passed,workflow,实验装置与技术路线图
+challenge-142d91a2,73.3333,1,passed,workflow,写作15｜开题报告与研究计划书
+challenge-cf1995b5,73.3333,1,passed,workflow,实验方案生成与优化
+challenge-9562cc8d,72.3333,1,passed,workflow,科研数据可视化
+graphical-abstract-7030fff2,72.3333,1,passed,workflow,Graphical Abstract（图形摘要）
+ppt-6ad93034,72,1,passed,workflow,学术 PPT 生成与编辑
+challenge-95061011,72,1,passed,workflow,多文档比较与整合
+challenge-83d4f050,71,1,passed,workflow,生物机制图与通路图
+challenge-105b70ee,71,1,passed,workflow,文献结论与数据提取
+riemann-hypothesis-season-2-76k-compact-proof-comp-ee3261a6,70.3267,11,passed,rh,Riemann Hypothesis — Season 2: 76k Compact Proof Compression (grh-compact)
+lean-4-verification-rh-core-pillar-7-connectedness-ec7f9c89,69.8996,3,passed,rh,Lean 4 Verification (RH Core Pillar 7): Connectedness of Zariski Basic Opens of Irreducible Complex Varieties
+ppt-710fbc72,69.6667,1,passed,workflow,学术 PPT 模板与格式适配
+challenge-e97137c9,69.3333,1,passed,workflow,文献综述生成
+challenge-7c37626c,68.3333,1,passed,workflow,公式解析与数学推理
+challenge-c0e1e220,67.6667,1,passed,workflow,统计分析与结果解读
+product-arena-05-64faa4a2,67.3333,2,passed,workflow,写作09｜方法与实验章节写作
+product-arena-01-5a9928c1,67,2,passed,workflow,阅读03｜文献翻译
+product-arena-08-3027d350,66.6667,3,passed,workflow,阅读01｜文献文档解析
+challenge-caca73b2,66.6667,1,passed,workflow,写作10｜结果与讨论章节写作
+challenge-da62e8d4,66.3333,1,passed,workflow,论文复现与方法验证
+challenge-a7eb6816,66,1,passed,workflow,写作17｜科研成果转化写作
+challenge-bb17a294,66,1,passed,workflow,写作12｜学术翻译与双语写作
+challenge-ec02b694,65.6667,1,passed,workflow,实验参数优化建议
+challenge-2bfd9194,65.6667,1,passed,workflow,科研资料库与文件管理
+challenge-7be76e91,65,1,passed,workflow,实验方案比较与选择
+challenge-5b90f5e9,64.6667,1,passed,workflow,系统性文献检索与纳排筛选
+lean-4-verification-rh-core-pillar-9-gelfand-graev-509f3aa4,64.6321,1,passed,rh,Lean 4 Verification (RH Core Pillar 9): Gelfand–Graev Whittaker Multiplicity One for GL_k(F_q)
+challenge-5c56458d,64.3333,1,passed,workflow,科研数据库查询与分析
+challenge-8021aacb,64.3333,1,passed,workflow,论文结构与逻辑优化
+challenge-ad3e9357,64,1,passed,workflow,专利与技术文献检索
+product-arena-04-4b82ad21,64,1,passed,workflow,写作08｜引言与相关工作写作
+product-arena-06-6d8cf72b,63.3333,2,passed,workflow,阅读10｜文献总结与结构化笔记
+agent-6aefb2fd,63.3333,1,passed,workflow,多步骤数据分析 Agent
+challenge-802a7115,63.3333,1,passed,workflow,跨语言文献检索
+challenge-2815a418,63,2,passed,workflow,审稿回复与论文修改
+product-arena-09-0e8befd4,62.6667,2,passed,workflow,阅读14｜Nanopublication
+product-arena-10-760d1a0b,62.6667,2,passed,workflow,阅读15｜文献知识图谱构建
+challenge-bace1c46,62.6667,1,passed,workflow,文献研究质量评价
+challenge-a2909a72,61.6667,1,passed,workflow,学术文献检索
+lean-4-verification-rh-sub-theorem-5-5-dirichlet-r-4e88d6c7,61.659,3,passed,rh,Lean 4 Verification (RH Warm-Up 5/5): Dirichlet Nonvanishing Implies Full-Plane Zeta Theorem
+challenge-a0e888fa,61.3333,1,passed,workflow,科研数据清洗与处理
+lean-4-verification-rh-sub-theorem-1-5-right-half-71a32b94,61.0556,3,passed,rh,Lean 4 Verification (RH Warm-Up 1/5): Right-Half-Plane Nonvanishing Implies RH
+challenge-96263d10,61,1,passed,workflow,学术格式与模板适配
+product-arena-07-865de7e4,60,2,passed,workflow,写作13｜LaTeX 写作与编译
+challenge-98e5a474,58.3333,3,passed,workflow,科研示意图生成与编辑
+lean-4-verification-rh-sub-theorem-4-5-right-half-a53f5c0d,57.6822,3,passed,rh,Lean 4 Verification (RH Warm-Up 4/5): Right-Half-Plane Nonvanishing Implies Critical-Strip GRH
+benchmark-a1d81ca4,57.6667,2,passed,workflow,文献阅读 Benchmark 与评测工具
+product-arena-03-429cc14d,57.3333,2,passed,workflow,写作04｜参考文献与引用管理
+lean-4-verification-rh-core-pillar-11-bochner-mart-0121963b,56.7567,2,passed,rh,Lean 4 Verification (RH Core Pillar 11): Bochner–Martin / Osgood Theorem on Nonvanishing Jacobian of Injective Holomorphic Maps
+challenge-f35e4ca5,56,1,passed,workflow,阅读02｜科研图表解析
+challenge-e7598a44,56,1,passed,workflow,科研问题驱动检索
+challenge-b810ef56,56,1,passed,workflow,写作05｜文献证据驱动写作
+lean-4-verification-rh-sub-theorem-2-5-right-half-7bcb674e,55.9125,3,passed,rh,Lean 4 Verification (RH Warm-Up 2/5): Right-Half-Plane Nonvanishing Implies Primitive GRH
+lean-4-verification-rh-sub-theorem-3-5-primitive-n-e3c5ac2e,54.7884,3,passed,rh,Lean 4 Verification (RH Warm-Up 3/5): Primitive Implies All-Character Nonvanishing
+lean-4-verification-rh-core-pillar-13-hermitian-cu-6e1ac05a,54.7821,2,passed,rh,"Lean 4 Verification (RH Core Pillar 13): Hermitian Curvature Lattice Box Sum, Sharp Recursion & Principal Minor Count"
+lean-4-verification-rh-core-pillar-12-cyclotomic-p-3bfcc9a1,53.4054,2,passed,rh,"Lean 4 Verification (RH Core Pillar 12): Cyclotomic Power Series Rigidity (Weierstrass Division, Simplicity & Frobenius Rescaling)"
+lean-4-verification-rh-core-pillar-1-5-classical-z-c7f72729,53.131,4,passed,rh,Lean 4 Verification (RH Core Pillar 1/5): Classical Zero-Free Region for ζ(s)
+lean-4-verification-rh-core-pillar-3-5-truncated-e-9cef4156,52.6838,4,passed,rh,Lean 4 Verification (RH Core Pillar 3/5): Truncated Explicit Formula for Dirichlet L-Functions
+challenge-32c0210d,52,2,passed,workflow,学位论文与长文档写作
+lean-4-verification-rh-core-pillar-4-5-siegel-walf-dbc36883,51.4257,4,passed,rh,Lean 4 Verification (RH Core Pillar 4/5): Siegel–Walfisz Character Prime Sum Bound
+lean-4-verification-rh-core-pillar-10-jacquet-lang-8fa3c55d,50.8962,1,passed,rh,Lean 4 Verification (RH Core Pillar 10): Jacquet–Langlands / Selberg Trace Formula for Hilbert–Modular Torus Kernels
+lean-4-verification-rh-core-pillar-8-siegel-weil-u-4d13d2e3,50.8133,1,passed,rh,Lean 4 Verification (RH Core Pillar 8): Siegel–Weil Unramified Local Hermitian Density & Siegel Series Identity
+lean-4-verification-rh-fast-sub-pillar-26-finite-a-74f8b9d6,50.0122,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 26): Finite Adelic Covolume of Unitary Groups
+lean-4-verification-rh-fast-sub-pillar-33-sharp-re-61f92bf2,50.0002,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 33): Sharp-Restriction Compact-Dual Formal Degree & Volume-Mass Bound
+lean-4-verification-rh-fast-sub-pillar-49-flag-var-ec1e70fc,50,3,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 49): Flag Variety Degree Polynomial Evaluation & Weyl Dimension Formula
+lean-4-verification-rh-fast-sub-pillar-36-pure-fam-6f33c45b,50,4,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 36): Pure Family Decomposition of CM Period Sublattices
+lean-4-verification-rh-fast-sub-pillar-48-ramified-2df0f135,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 48): Ramified Diagonal Slope-Line Formula for GL₆ Hida Families
+lean-4-verification-rh-fast-sub-pillar-41-siegel-l-b778aa67,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 41): Siegel-Lattice Cokernel GL Rank Counts & Non-Generic Orbital Vanishing
+lean-4-verification-rh-fast-sub-pillar-45-poincar-687bacd7,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 45): Poincaré–Lelong Arithmetic Height Formula via Inverse Line Bundles
+lean-4-verification-rh-fast-sub-pillar-29-hecke-pa-a6eb1336,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 29): Hecke Partial Zeta Functional Equation for Ideal Classes
+lean-4-verification-rh-fast-sub-pillar-42-ramified-0dbbd3e4,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 42): Ramified Coefficient Chains & Frobenius-Lift Lattice Bounds
+lean-4-verification-rh-fast-sub-pillar-34-intersec-2e24550a,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 34): Intersection-Theoretic Projection Formula for Finite Morphism Degrees
+lean-4-verification-rh-fast-sub-pillar-32-curve-dv-48a58707,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 32): Curve DVR Specialization & GL₂/GL₃ Deformation Propagation
+lean-4-verification-rh-fast-sub-pillar-30-theta-un-9058e5c0,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 30): Theta Uniformization of Complex Abelian Varieties
+lean-4-verification-rh-fast-sub-pillar-35-adelic-h-8cdb9102,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 35): Adelic Hermitian Amplitude Expansion Over Finite Places
+lean-4-verification-rh-fast-sub-pillar-28-fundamen-7b3737ce,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 28): Fundamental Domain Point Bound for Unitary Quotients
+lean-4-verification-rh-fast-sub-pillar-27-tale-coh-2fe2e505,50,1,passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 27): Étale Cohomology Integral Surjective Descent (B4)
+lean-4-verification-rh-fast-sub-pillar-31-p-adic-t-e6efa79b,49.9993,1,partial,rh,Lean 4 Verification (RH Fast Sub-Pillar 31): p-adic Étale Comparison Map & First Chern Class Uniqueness
+lean-4-verification-rh-fast-sub-pillar-44-semiabel-189ffecd,49.9893,1,partial,rh,Lean 4 Verification (RH Fast Sub-Pillar 44): Semiabelian Torus-Extension Point Lifting Over Field Extensions
+lean-4-verification-rh-core-pillar-2-5-chebotarev-3c22e466,49.9698,3,partial,rh,Lean 4 Verification (RH Core Pillar 2/5): Chebotarev Density Existence Theorem over Q
+lean-4-verification-rh-fast-sub-pillar-52-flat-the-5a418f48,49.7871,1,partial,rh,Lean 4 Verification (RH Fast Sub-Pillar 52): Flat Theta Maps Converge to Theta Functions
+signed-distance-function-based-curvature-flow-conv-7ba806cf,49,1,partial,science,Signed Distance Function Based Curvature Flow Convergence Test
+binodal-threshold-determination-from-cahn-hilliard-1ffe77c1,49,1,partial,science,Binodal Threshold Determination from Cahn-Hilliard Equilibrium Solutions
+safeguarding-augmented-lagrangian-optimization-for-7d33ac65,49,1,partial,science,Safeguarding Augmented Lagrangian Optimization for Concave Quadratic Problem
+large-signal-average-model-mode-transition-simulat-1023c524,49,1,partial,science,Large-signal average model mode transition simulation for a buck converter
+information-amount-equalization-via-shannon-entrop-87829bd3,49,4,partial,science,Information Amount Equalization via Shannon Entropy
+hybrid-control-simulation-for-three-cell-dc-dc-con-9e49f8d9,49,4,partial,science,Hybrid Control Simulation for Three-Cell DC-DC Converter
+euler-number-approximation-for-sphere-and-torus-us-0a05841d,47.2,1,partial,science,Euler number approximation for sphere and torus using diffuse interface energy
+compute-m-efficient-farm-plans-by-linear-programmi-0d98f7fb,36.75,1,partial,science,Compute MΓ-efficient farm plans by linear programming
+challenge-51977f9b,0,1,not passed,workflow,系统性文献综述
+lean-4-verification-rh-fast-sub-pillar-40-residual-8d2f5cb3,0,2,not passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 40): Residual-Spectrum Normalized Unipotent Measure & Constant-Term Dictionary
+lean-4-verification-rh-fast-sub-pillar-37-bernstei-4cf641b0,0,2,not passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 37): Bernstein–Zelevinsky Finite Length of Jacquet Modules & Parabolic Induction
+lean-4-verification-rh-fast-sub-pillar-53-unitary-3eeac652,0,3,not passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 53): Unitary Trace Formula Geometric Side Separable Test Identity
+lean-4-verification-rh-fast-sub-pillar-46-saturate-ea3911e4,0,3,not passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 46): Saturated Ordinary Ideal Cuts Out the Crystalline Locus
+lean-4-verification-rh-core-pillar-14-every-charac-8c55e8b5,0,1,not passed,rh,"Lean 4 Verification (RH Core Pillar 14): Every-Character Nonvanishing from Green, VWin & Definite-Side Hypotheses (Dominator 5)"
+lean-4-verification-rh-fast-sub-pillar-50-siegel-w-6b6fc293,0,1,not passed,rh,Lean 4 Verification (RH Fast Sub-Pillar 50): Siegel–Weil Rank-One Sub-Density Euler-Product Bound
+lean-4-verification-rh-core-pillar-5-5-functorial-d282e185,0,1,not passed,rh,Lean 4 Verification (RH Core Pillar 5/5): Functorial Resolution of Singularities in Char 0
+lean-4-verification-riemann-hypothesis-levent-alpo-78ee076d,0,1,not passed,rh,Lean 4 Verification: Riemann Hypothesis (Levent Alpoge Formalization)
+challenge-073af7d3,,1,not scored,unscored,研究前沿与趋势分析
+challenge-041f89c5,,1,not scored,unscored,科研选题与创新性评估
+agent-f8fb8bda,,1,not scored,unscored,深度研究 Agent
+challenge-e5e3be30,,1,not scored,unscored,文献证据溯源与事实核验
+challenge-8354c69a,,2,not scored,unscored,实验结果解释与异常分析
+challenge-c050aaed,,1,not scored,unscored,阅读批注与知识沉淀
+challenge-666fefb0,,1,not scored,unscored,文献与资料自动分类
+challenge-80dd5ddc,,1,not scored,unscored,科研知识库问答
+challenge-139745c7,,1,not scored,unscored,科研文件智能检索
+challenge-2dd1f64c,,1,not scored,unscored,文献筛选与智能排序
+challenge-60a8202d,,1,not scored,unscored,引文追踪与关联文献发现
+challenge-1e85736f,,1,not scored,unscored,最新文献发现与追踪
+challenge-5c918ff0,,1,not scored,unscored,多数据库联合检索
+challenge-cbe96f01,,1,not scored,unscored,引用与事实核验
+equivalence-verification-of-basis-pursuit-and-diss-baae2be9,,1,not scored,unscored,Equivalence Verification of Basis Pursuit and Dissipation Minimization
+value-at-risk-robust-optimization-algorithm-with-o-b6c88f3e,,1,not scored,unscored,Value-at-Risk robust optimization algorithm with over-solving criterion on a 1D test function
+optimal-importance-sampling-via-saa-newton-for-asi-e5d31592,,1,not scored,unscored,Optimal Importance Sampling via SAA-Newton for Asian Option Pricing under NIG Process
+independent-demand-spot-price-portfolio-procuremen-96d2002f,,1,not scored,unscored,Independent Demand-Spot Price Portfolio Procurement: Optimal Quantities and Cost
+chaos-percentage-mapping-in-parameter-slices-of-a-e3254704,,1,not scored,unscored,Chaos Percentage Mapping in Parameter Slices of a 1D Economic Map
+stochastic-mirror-descent-for-approximate-least-fa-02bed58b,,1,not scored,unscored,Stochastic Mirror Descent for Approximate Least-Favorable Distribution and Nearly Optimal Test
+derive-the-fully-nonlinear-pde-volatility-selector-0240569f,,1,not scored,unscored,"Derive the fully nonlinear PDE, volatility selector, and closed forms for quadratic and exponential terminal data under G-expectation."
+amplitude-dependent-propagation-constant-in-a-nonl-1b9f4c8e,,1,not scored,unscored,Amplitude-Dependent Propagation Constant in a Nonlinear Rectangular Waveguide via Perturbation Theory
+end-to-end-path-loss-and-capacity-in-multi-carrier-15a83d48,,1,not scored,unscored,End-to-End Path Loss and Capacity in Multi-Carrier IP3/Ca2+ Astrocyte Molecular Communication
+computation-of-te-and-tm-mode-amplitudes-in-a-plan-ab368243,,1,not scored,unscored,Computation of TE and TM Mode Amplitudes in a Planar Dielectric Waveguide
+normalized-guide-index-computation-for-epq-x-modes-5e82a641,,1,not scored,unscored,Normalized Guide Index Computation for Epq^x Modes of an Optical Strip Waveguide
+conjugate-gradient-acceleration-for-regularized-su-1bc8268f,,1,not scored,unscored,Conjugate Gradient Acceleration for Regularized Superresolution
+phase-shift-computation-for-double-dielectric-slab-a346714c,,3,not scored,unscored,Phase Shift Computation for Double Dielectric Slab-Loaded Air-Filled SIW
+attenuation-of-dominant-mode-in-a-lossy-slab-waveg-8c377e2f,,2,not scored,unscored,Attenuation of Dominant Mode in a Lossy Slab Waveguide
+tikhonov-regularized-osnr-extraction-from-low-reso-1b1358d2,,2,not scored,unscored,Tikhonov Regularized OSNR Extraction from Low-Resolution Optical Spectra
+harmonic-balance-stability-boundary-for-buck-conve-8f255014,,1,not scored,unscored,Harmonic-Balance Stability Boundary for Buck Converter with HAF Chaos Controller
+band-limited-signal-extrapolation-with-energy-conc-4c7a26ae,,1,not scored,unscored,Band-Limited Signal Extrapolation with Energy-Concentration Priors
+spin-3-2-entanglement-power-and-zero-entanglement-f37e43b7,,1,not scored,unscored,Spin-3/2 entanglement power and zero-entanglement conditions
+challenge-6d49afcd,,1,not scored,unscored,四个六能级系统的稀疏实纯态（无提示初版）
+challenge-0f59add0,,1,not scored,unscored,四个六能级系统的稀疏实纯态（稀疏性评分修订版）
+challenge-01101892,,1,not scored,unscored,四个六能级系统中的稀疏实态与局域不等价（双目标版）
